@@ -41,8 +41,6 @@
 
   **-** Nesta funcionalidade tem como objetivo de imprimir as listas cridas nos Ficheiros.
 
-***
-
 # Trabalho Realizado Por:
 
 **>**[86108] Pedro Amado 
