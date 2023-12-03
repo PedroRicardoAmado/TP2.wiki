@@ -12,4 +12,15 @@
 
 ##  Clientes
 
+- Nesta funcionalidade o utilizador poderá criar o registro de novos Clientes na base de dados da oficina, poderá também visualizar a lista de clientes com os seguintes dados do cliente:
+
+ * Nome
+ * NIF
+ * Morada
+ * Contacto
+
+## Veículos 
+
+ 
+
 
