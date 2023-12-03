@@ -8,7 +8,9 @@
 
 ### Main
 
- >  **-** Este e a pagina principal, aonde o utilizador poderá aceder as seguintes funcionalidades.
+
+***
+ **-** Este e a pagina principal, aonde o utilizador poderá aceder as seguintes funcionalidades.
 
 ###  Clientes
 
@@ -48,6 +50,4 @@
 
 **>**[86108] Pedro Amado 
 **>**[85280] Rodrigo Corpas
-
-
 
