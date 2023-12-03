@@ -7,8 +7,6 @@
 
 ### Main
 
-
-***
  **-** Este e a pagina principal, aonde o utilizador poderá aceder as seguintes funcionalidades.
 
 ###  Clientes
