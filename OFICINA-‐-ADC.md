@@ -21,6 +21,33 @@
 
 ## Veículos 
 
- 
+**-** Nesta funcionalidade o utilizador poderá criar o registro de novos Veículos na base de dados da oficina, poderá também visualizar a lista de Veículos com os seguintes dados:
+
+ * Matricula 
+ * Marca
+
+## Fatura 
+
+**-** Nesta funcionalidade o utilizador poderá criar novas faturas e imprimir as mesmas, aonde na fatura estará a constar os seguintes dados:
+
+  * Cliente
+  * Veiculo
+  * Data
+
+## Ficheiros
+
+**-** Nesta funcionalidade o utilizador poderá guardar as listas das funcionalidades anteriores, poderá visualizar as as listas guardadas.
+
+## Terminal 
+
+**-** Nesta funcionalidade tem como objetivo de imprimir as listas cridas nos Ficheiros.
+
+***
+
+## Trabalho Realizado Por:
+
+**>**[86108] Pedro Amado 
+**>**[85280] Rodrigo Corpas
+
 
 
