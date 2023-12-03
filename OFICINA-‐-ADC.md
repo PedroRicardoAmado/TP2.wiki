@@ -43,7 +43,7 @@
 
 ***
 
-## Trabalho Realizado Por:
+# Trabalho Realizado Por:
 
 **>**[86108] Pedro Amado 
 **>**[85280] Rodrigo Corpas
