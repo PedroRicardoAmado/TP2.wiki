@@ -2,7 +2,7 @@
 
 ***
 
-> Esta Wiki tem como objetivo Principal explicar todas as funcionalidades da aplicação da oficina ADC.
+**>** Esta Wiki tem como objetivo Principal explicar todas as funcionalidades da aplicação da oficina ADC.
 
 # Funcionalidades
 
